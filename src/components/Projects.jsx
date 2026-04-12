@@ -5,7 +5,7 @@ const Projects = () => {
   const customProjects = [
     {
       title: "Video Calling Web Application",
-      date: "Nov 2024 – Jan 2025",
+      date: "Jan 2026 – Mar 2026",
       stack: ["React.js", "Node.js", "WebRTC", "Socket.IO", "Tailwind CSS"],
       points: [
         "Engineered a real-time video calling platform using WebRTC for P2P streaming & Socket.IO for signalling, achieving sub-200ms latency.",
@@ -15,12 +15,12 @@ const Projects = () => {
       ],
       links: {
         github: "https://github.com/animeshtxt/Animo-Meet-Frontend",
-        live: "https://animo-meet.onrender.com/",
+        live: "https://meet.animeshm.dev/",
       },
     },
     {
       title: "Property Listing & Rental Platform",
-      date: "Jan 2025 – Mar 2025",
+      date: "Jan 2025 – May 2025",
       stack: ["React.js", "Node.js", "Express.js", "MongoDB", "Mapbox"],
       points: [
         "Implemented location-based search feature using Mapbox and MongoDB, allowing users to find properties within a specific radius efficiently.",
@@ -48,11 +48,11 @@ const Projects = () => {
     },
     {
       title: "General Championship 2025 (Inter Hall Opensoft)",
-      date: "Mar 2024 – Apr 2024",
+      date: "Mar 2025 – Apr 2025",
       stack: ["React.js", "TypeScript", "FastAPI", "PostgreSQL", "Material UI"],
       points: [
         "Addressed Deloitte's challenge to design an AI-driven conversational bot aimed at enhancing 35,000+ employee well-being.",
-        "With a 15-member team, developed an intuitive conversational interface using React.js, TypeScript, and Material UI.",
+        "Collaborated within a cross-functional team to engineer a responsive conversational frontend using React.js, TypeScript, and Material UI.",
         "Created backend with FastAPI and PostgreSQL to process HR datasets and analyze mood data for personalized responses.",
         "Engineered reporting workflows and escalation logic to efficiently automate HR responses and reduce manual effort.",
       ],
