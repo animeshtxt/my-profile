@@ -1,6 +1,6 @@
 import React from "react";
 import { FileText, MapPin, Phone } from "lucide-react";
-const profilePic = "/Animesh_Mondal.jpg";
+const profilePic = "/Animesh_Mondal_Profile.jpg";
 const resumePDF = "/Animesh_Mondal_IIT_Kharagpur.pdf";
 
 const Hero = () => {
